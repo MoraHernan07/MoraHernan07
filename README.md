@@ -3,10 +3,14 @@
 </div>
 
 <h1 align="center">Hi there, I'm Luis Morales Hernández</h1>
-<h3 align="center"> Blockchain & Smart Contract Developer | Data Scientist</h3>
+<h3 align="center">Smart Contract Developer | Data Science Engineer | Financial Analysis</h3>
 
 <p align="center">
-  I am a Data Science student blending statistical analysis with decentralized technologies. My focus is on developing secure Smart Contracts, building robust Web3 architecture, and leveraging data-driven engineering to create high-impact technological solutions.
+  I am a Smart Contract Developer and Data Science Engineer combining blockchain 
+  architecture, financial analysis, and data-driven decision making. My work sits 
+  at the intersection of decentralized technologies and quantitative finance — 
+  building systems that process, evaluate, and communicate real-world financial 
+  and blockchain data.
 </p>
 
 <p align="center">
@@ -18,29 +22,44 @@
 
 ### Where I'm Heading
 
-*   **High-Impact Tech Initiatives:** Currently involved in researching and developing high-impact projects that intersect data analytics with decentralized infrastructure to solve real-world problems.
-*   **Smart Cities & Blockchain:** Structuring a comprehensive proposal targeted for the Smart City Expo LATAM 2027, focusing on models for the real-time verification of public projects through blockchain technology.
-*   **Continuous Certification:** Finalizing my IBM Data Science Professional Certificate to solidify my foundation in statistical modeling and machine learning.
-*   **Global Reach:** Fully proficient in English (C1) and actively studying German to facilitate future international mobility and collaborations.
+* **Smart Contracts & Blockchain:** Developing secure smart contract architecture 
+  in Solidity using Foundry, applied to DeFi protocols and decentralized 
+  application design.
+* **Financial & Economic Analysis:** Building expertise in corporate finance, 
+  investment evaluation, and econometrics — certified by UNAM in corporate finance 
+  and expanding into public sector economic analysis.
+* **Data Science:** IBM Data Science training with focus on Python, statistical 
+  modeling, and analytical tools applied to real-world projects.
+* **Global Profile:** C1 English proficiency (TOEFL ITP 587). Currently studying 
+  German for future international collaboration.
 
 ---
 
 ### What I Know
 
-*   **Blockchain & Web3:** Smart Contract architecture, Solidity, Foundry (testing and deployment), and decentralized protocol optimization.
-*   **Data Science & Statistics:** Statistical modeling, data processing, quantitative analysis, and extracting actionable insights from complex datasets.
-*   **Engineering Mindset:** Bridging the gap between software development, data structuring, and logical system design.
+* **Blockchain & Web3:** Smart Contract architecture, Solidity, Foundry (testing 
+  and deployment), and decentralized protocol optimization.
+* **Financial Analysis:** DuPont Decomposition, NPV / IRR, Liquidity Analysis, 
+  Corporate Valuation, Capital Structure, Excel Financial Modeling.
+* **Data Science & Analytics:** Python, statistical modeling, data processing, 
+  quantitative analysis, and extracting actionable insights from complex datasets.
+* **Engineering Mindset:** Bridging the gap between software development, data 
+  structuring, and logical system design.
 
 ---
 
 ### What I'm Currently Working On
 
-*   Developing robust, secure Smart Contracts focusing on advanced Solidity modifiers and optimized architecture for decentralized applications.
-*   Architecting an automated financial agent for cryptocurrency markets, leveraging statistical data modeling and technical indicators (such as EMA, RSI, and MACD) to optimize algorithmic trading strategies.
-*   Building scalable data models to support emerging Web3 infrastructures.
+* Advancing **Blockchain Accelerator Master's program** — smart contract 
+  architecture in Solidity/Foundry applied to DeFi protocols.
+* Completing **Excel Skills for Business Advanced** (Macquarie University) to 
+  strengthen financial reporting and dashboard capabilities.
+* Expanding into **econometrics and public sector economic analysis** in 
+  preparation for the UNAM Economics degree starting August 2026.
 
-<br/>
+---
 
 <p align="center">
-  <i>Always open to connecting over blockchain development, statistical data science, or high-impact tech solutions.</i>
+  <i>Always open to connecting over blockchain development, financial analysis, 
+  or data science solutions.</i>
 </p>
