@@ -1,65 +1,45 @@
-<div align="center">
-  <img src="https://images.alphacoders.com/123/thumb-1920-1239282.png" alt="Blockchain Banner" width="100%">
-</div>
-
-<h1 align="center">Hi there, I'm Luis Morales Hernández</h1>
-<h3 align="center">Smart Contract Developer | Data Science Engineer | Financial Analysis</h3>
-
 <p align="center">
-  I am a Smart Contract Developer and Data Science Engineer combining blockchain 
-  architecture, financial analysis, and data-driven decision making. My work sits 
-  at the intersection of decentralized technologies and quantitative finance — 
-  building systems that process, evaluate, and communicate real-world financial 
-  and blockchain data.
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:123b6d,100:1a62ff&height=170&section=header&text=Luis%20Morales%20Hernandez&fontSize=38&fontColor=ffffff&desc=Full-stack%20engineer%20%7C%20TypeScript%2C%20Node.js%2C%20Solidity&descSize=16&descAlignY=72" alt="Luis Morales Hernandez" width="100%" />
 </p>
 
 <p align="center">
-  <a href="mailto:mxlmh20@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/luis-morales-hernandez-b88b29399/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  Full-stack engineer in Puebla, Mexico. I build web products end to end in TypeScript and Node.js,
+  and I test smart contracts with Foundry invariants and Echidna.
+  I run an e-commerce store in production. Open to remote work.
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/luismorales-web3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mxlmh20@gmail.com"><img src="https://img.shields.io/badge/Email-123b6d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-remote%20work-1a62ff?style=for-the-badge" alt="Open to remote work" />
 </p>
 
 ---
 
-### Where I'm Heading
+### Featured projects
 
-* **Smart Contracts & Blockchain:** Developing secure smart contract architecture 
-  in Solidity using Foundry, applied to DeFi protocols and decentralized 
-  application design.
-* **Financial & Economic Analysis:** Building expertise in corporate finance, 
-  investment evaluation, and econometrics — certified by UNAM in corporate finance 
-  and expanding into public sector economic analysis.
-* **Data Science:** IBM Data Science training with focus on Python, statistical 
-  modeling, and analytical tools applied to real-world projects.
-* **Global Profile:** C1 English proficiency (TOEFL ITP 587). Currently studying 
-  German for future international collaboration.
+| Project | What it shows | Stack |
+|---|---|---|
+| [**shipping-quote-engine**](https://github.com/MoraHernan07/shipping-quote-engine) · [live demo](https://morahernan07.github.io/shipping-quote-engine) | Shipping quotes from a real store: box packing, billable weight, carrier tiers, integer money | TypeScript, tests, GitHub Actions |
+| **orders-payments-api** *(in progress)* | Orders and payments with a fake provider, idempotent webhooks, order state machine | TypeScript, Node.js, PostgreSQL, Docker |
+| [**Secure-NFT-Marketplace**](https://github.com/MoraHernan07/Secure-NFT-Marketplace) | NFT exchange with custom errors and full branch coverage | Solidity, Foundry, OpenZeppelin |
+| [**Staking-App**](https://github.com/MoraHernan07/Staking-App-) | ERC-20 staking with time-locked yields | Solidity, Foundry |
 
----
-
-### What I Know
-
-* **Blockchain & Web3:** Smart Contract architecture, Solidity, Foundry (testing 
-  and deployment), and decentralized protocol optimization.
-* **Financial Analysis:** DuPont Decomposition, NPV / IRR, Liquidity Analysis, 
-  Corporate Valuation, Capital Structure, Excel Financial Modeling.
-* **Data Science & Analytics:** Python, statistical modeling, data processing, 
-  quantitative analysis, and extracting actionable insights from complex datasets.
-* **Engineering Mindset:** Bridging the gap between software development, data 
-  structuring, and logical system design.
-
----
-
-### What I'm Currently Working On
-
-* Advancing **Blockchain Accelerator Master's program** — smart contract 
-  architecture in Solidity/Foundry applied to DeFi protocols.
-* Completing **Excel Skills for Business Advanced** (Macquarie University) to 
-  strengthen financial reporting and dashboard capabilities.
-* Expanding into **econometrics and public sector economic analysis** in 
-  preparation for the UNAM Economics degree starting August 2026.
-
----
+### Stack
 
 <p align="center">
-  <i>Always open to connecting over blockchain development, financial analysis, 
-  or data science solutions.</i>
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,postgres,mysql,docker,html,css,figma,solidity,python,git,githubactions&perline=13" alt="Tech stack" />
 </p>
+
+- **Backend:** TypeScript, Node.js, REST APIs, MySQL, PostgreSQL, Docker
+- **Frontend:** HTML, CSS, JavaScript, Figma
+- **Smart contracts:** Solidity, Foundry, Echidna, OpenZeppelin, UUPS proxies
+- **Data and finance:** Python, SQL, financial analysis (NPV, IRR, valuation)
+
+### Now
+- Building **orders-payments-api**: payments, webhooks and retries done right.
+- Data Science Engineering at UPAEP.
+
+---
+
+<p align="center"><sub>Spanish (native) · English (TOEFL ITP 587)</sub></p>
