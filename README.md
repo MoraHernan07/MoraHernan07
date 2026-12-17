@@ -21,7 +21,7 @@
 | Project | What it shows | Stack |
 |---|---|---|
 | [**orders-payments-api**](https://github.com/MoraHernan07/orders-payments-api) · [live walkthrough](https://morahernan07.github.io/orders-payments-api/) | Orders and payments API: idempotency keys, HMAC-signed webhooks, state machines, row locks, refunds. 65 tests, CI | TypeScript, Node.js, PostgreSQL, Docker |
-| **Reyes Felinos certificates** · [live verifier](https://reyesfelinos.com/certificados/) · [contract](https://arbiscan.io/address/0x9d420B739e1869A9D9aC99703B3Ff442Ab85bEC2) | Certificates of authenticity for a real client, live on Arbitrum One. Anyone can verify with a code, no wallet needed | Solidity, Foundry, Echidna, Slither, viem, PHP |
+| [**Reyes Felinos certificates**](https://github.com/MoraHernan07/reyes-felinos-certificates) · [live verifier](https://reyesfelinos.com/certificados/) · [contract](https://arbiscan.io/address/0x9d420B739e1869A9D9aC99703B3Ff442Ab85bEC2) | Certificates of authenticity for a real client, live on Arbitrum One. Anyone can verify with a code, no wallet needed | Solidity, Foundry, Echidna, Slither, viem, PHP |
 | [**shipping-quote-engine**](https://github.com/MoraHernan07/shipping-quote-engine) · [live demo](https://morahernan07.github.io/shipping-quote-engine) | Shipping quotes from a real store: box packing, billable weight, carrier tiers, integer money | TypeScript, tests, GitHub Actions |
 | [**Secure-NFT-Marketplace**](https://github.com/MoraHernan07/Secure-NFT-Marketplace) | NFT exchange with custom errors and full branch coverage | Solidity, Foundry, OpenZeppelin |
 
