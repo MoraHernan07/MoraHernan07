@@ -5,7 +5,7 @@
 <p align="center">
   Full-stack engineer in Puebla, Mexico. I build web products end to end in TypeScript and Node.js,
   and I test smart contracts with Foundry invariants and Echidna.
-  I run an e-commerce store in production. Open to remote work.
+  I run an e-commerce store in production (<a href="https://fiddelo.com">fiddelo.com</a>). Open to remote work.
 </p>
 
 <p align="center">
@@ -20,10 +20,10 @@
 
 | Project | What it shows | Stack |
 |---|---|---|
+| [**orders-payments-api**](https://github.com/MoraHernan07/orders-payments-api) · [live walkthrough](https://morahernan07.github.io/orders-payments-api/) | Orders and payments API: idempotency keys, HMAC-signed webhooks, state machines, row locks, refunds. 65 tests, CI | TypeScript, Node.js, PostgreSQL, Docker |
+| **Reyes Felinos certificates** · [live verifier](https://reyesfelinos.com/certificados/) · [contract](https://arbiscan.io/address/0x9d420B739e1869A9D9aC99703B3Ff442Ab85bEC2) | Certificates of authenticity for a real client, live on Arbitrum One. Anyone can verify with a code, no wallet needed | Solidity, Foundry, Echidna, Slither, viem, PHP |
 | [**shipping-quote-engine**](https://github.com/MoraHernan07/shipping-quote-engine) · [live demo](https://morahernan07.github.io/shipping-quote-engine) | Shipping quotes from a real store: box packing, billable weight, carrier tiers, integer money | TypeScript, tests, GitHub Actions |
-| **orders-payments-api** *(in progress)* | Orders and payments with a fake provider, idempotent webhooks, order state machine | TypeScript, Node.js, PostgreSQL, Docker |
 | [**Secure-NFT-Marketplace**](https://github.com/MoraHernan07/Secure-NFT-Marketplace) | NFT exchange with custom errors and full branch coverage | Solidity, Foundry, OpenZeppelin |
-| [**Staking-App**](https://github.com/MoraHernan07/Staking-App-) | ERC-20 staking with time-locked yields | Solidity, Foundry |
 
 ### Stack
 
@@ -37,9 +37,10 @@
 - **Data and finance:** Python, SQL, financial analysis (NPV, IRR, valuation)
 
 ### Now
-- Building **orders-payments-api**: payments, webhooks and retries done right.
+- Rebuilding the Reyes Felinos platform around its on-chain certificates.
+- Next: learning Java and Spring Boot by porting **orders-payments-api**.
 - Data Science Engineering at UPAEP.
 
 ---
 
-<p align="center"><sub>Spanish (native) · English (TOEFL ITP 587)</sub></p>
+<p align="center"><sub>Spanish (native) · English B2 (TOEFL ITP 587)</sub></p>
